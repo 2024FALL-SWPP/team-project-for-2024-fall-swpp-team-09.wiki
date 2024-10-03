@@ -13,6 +13,14 @@
    </details>
    <details>
       <summary>
+         💡 Sprint
+      </summary>
+      <ul>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> Sprint 1 </a><li>
+      </ul>
+   </details>
+   <details>
+      <summary>
          📃 회의록
       </summary>
       <ul>
