@@ -1,6 +1,7 @@
 <h1> 🗓️ Planning </h1>
    <ul>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 프로젝트 기획서 </a></li>
+      <li><a> 협업툴 Jira 세팅 </a></li>
    </ul>
 <h1> 🛠️ Agile Process </h1>
    <details>
