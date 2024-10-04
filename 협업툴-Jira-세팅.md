@@ -8,29 +8,32 @@
 
 ### Jira 이슈 유형
 
-![스크린샷 2024-10-05 00.06.40.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0f344a09-b7ad-4540-8e2a-a3570a864b1e/42567a76-d7c6-42cc-aeea-d1c6e00a9467/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-05_00.06.40.png)
+<img width="222" alt="스크린샷 2024-10-05 00 06 40" src="https://github.com/user-attachments/assets/c8a40b1f-e99b-4840-8eb1-cab3bd13459e">
 
 1. 에픽 : 가장 상위 단의 작업 (기획 / 디자인, 블렌더 개발, 유니티 개발, 테스팅, 리팩토링으로 묶음)
 2. Story : 에픽 다음 계층의 작업으로 큼직한 작업을 분류
 3. Bug : 블렌더, 유니티 개발을 끝내고 Test를 진행할 때 Bug report에 사용
 4. 하위 작업 : Story 단위 작업들의 하위 작업을 정의 (각 담당자들에게 직접 할당되는 작업. 팀원들이 개발 상태 + 상세 설명을 업데이트해야하는 이슈)
 
+
+### 초기 Jira 이슈 계획 + 타임라인
+
+![302_game_2024-10-05_12 12am (1)](https://github.com/user-attachments/assets/826fd4c6-6bd7-461e-9fc7-614f19482e9b)
+
+
 ### 외부 앱 연동
 
 Slack을 Jira와 연동하여 Jira에 변화가 생길 때 team-09-jira-알림방에 알림이 가도록 연동. (무료)
 
-![스크린샷 2024-10-05 00.10.20.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0f344a09-b7ad-4540-8e2a-a3570a864b1e/b5cbda20-be8f-4344-a6ef-8f60ff1bbc1c/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-05_00.10.20.png)
+<img width="1278" alt="스크린샷 2024-10-05 00 10 20" src="https://github.com/user-attachments/assets/6c6befca-c776-4213-8c61-f660527f0726">
 
-### 초기 Jira 이슈 계획 + 타임라인
-
-![302_game_2024-10-05_12.12am.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0f344a09-b7ad-4540-8e2a-a3570a864b1e/a449884a-2c62-42ac-8657-1a9f4f602773/302_game_2024-10-05_12.12am.png)
 
 ### 스토리들을 스프린트 별로 분류해 관리
 
-![스크린샷 2024-10-05 00.14.45.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0f344a09-b7ad-4540-8e2a-a3570a864b1e/d36d8229-3664-4197-b546-f5ab0ba1d231/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-05_00.14.45.png)
+<img width="1439" alt="스크린샷 2024-10-05 00 14 45" src="https://github.com/user-attachments/assets/49811405-95e0-4d9f-a5f5-c67a0783c380">
 
 ### 보고서 유형
 
-![스크린샷 2024-10-05 00.16.24.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0f344a09-b7ad-4540-8e2a-a3570a864b1e/69017da1-a785-4e1b-be3f-5e111b2f24a9/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-05_00.16.24.png)
+<img width="1147" alt="스크린샷 2024-10-05 00 16 24" src="https://github.com/user-attachments/assets/4d5228ca-d555-469a-ac28-9808636d8649">
 
 ### 대시보드 유형
