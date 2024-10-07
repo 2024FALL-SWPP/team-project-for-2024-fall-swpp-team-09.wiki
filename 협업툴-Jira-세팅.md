@@ -42,7 +42,7 @@ Slack을 Jira와 연동하여 Jira에 변화가 생길 때 team-09-jira-알림�
 <img width="1147" alt="스크린샷 2024-10-05 00 16 24" src="https://github.com/user-attachments/assets/4d5228ca-d555-469a-ac28-9808636d8649">
 
 ### 대시보드 유형
-1. Metrices - 보고용
+1. Metrics - 보고용
 <img width="1426" alt="스크린샷 2024-10-07 22 35 40" src="https://github.com/user-attachments/assets/9e0b3e78-d67e-420c-820a-c203f2ab7828">
 
 2. 팀원 각자 할당 작업 체크용 대쉬보드
