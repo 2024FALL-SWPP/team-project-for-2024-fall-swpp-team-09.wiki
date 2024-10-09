@@ -10,7 +10,7 @@
       </summary>
       <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%EC%9D%BC%EB%B0%98-%EC%9D%B4%EC%83%81%ED%98%84%EC%83%81"> 일반 이상현상 </a></li>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 적대적 이상현상 (도망쳐야 하는 것) </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%EC%A0%81%EB%8C%80%EC%A0%81-%EC%9D%B4%EC%83%81%ED%98%84%EC%83%81-(%EB%8F%84%EB%A7%9D%EC%B3%90%EC%95%BC-%ED%95%98%EB%8A%94-%EA%B2%83)"> 적대적 이상현상 (도망쳐야 하는 것) </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 적대적 이상현상 (인지해야 하는 것) </a></li>
    </details>
    <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 🔧 블렌더 작업</a></li>
