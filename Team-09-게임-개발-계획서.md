@@ -126,7 +126,7 @@
     10. 8개의 스테이지를 다 끝나면 시계가 9:00를 가리키고 있고, 강의실 문이 열리며 화면이 하얗게 fade out되고 학생들이 나가며 게임이 끝남.
 6. 예상 게임 화면 혹은 컨셉
     
-    https://lh7-rt.googleusercontent.com/docsz/AD_4nXct7DWs18t1gIk5jdguh1lAPE5v3v8T2NntTqK-Us7E1gLmbumprbK2F5sY_FN4lq-uVzsElNGedFJ1KlnPDOKQ0LboRkJV2Lx8klofKwJ5PuoeeM6oAIxXHvrE8-7_VRjIGTyvTXp18TfyIogHA6Q1yvCc?key=ag2vzU3IsQNO6HfrzxiWxQ
+    ![image (2)](https://github.com/user-attachments/assets/0e001e5a-0a3a-42c5-bbe2-e1e34149324b)
     
 
 ## Design & Planning
