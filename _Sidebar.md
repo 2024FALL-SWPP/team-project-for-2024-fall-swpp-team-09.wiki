@@ -3,6 +3,18 @@
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/Team-09-%EA%B2%8C%EC%9E%84-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C"> 게임 개발 계획서 </a></li>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%98%91%EC%97%85%ED%88%B4-Jira-%EC%84%B8%ED%8C%85"> 협업툴 Jira 세팅 </a></li>
    </ul>
+<h1> 💻 About our game </h1>
+   <details>
+      <summary>
+         🔮 이상현상
+      </summary>
+      <ul>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 일반 이상현상 </a><li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 적대적 이상현상 (도망쳐야 하는 것) </a><li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 적대적 이상현상 (인지해야 하는 것) </a><li>
+   </details>
+   <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> 🔧 블렌더 작업</a><li>
+   
 <h1> 🛠️ Agile Process </h1>
    <details>
       <summary>
