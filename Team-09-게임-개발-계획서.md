@@ -312,19 +312,3 @@
     
     ![image (2)](https://github.com/user-attachments/assets/0e001e5a-0a3a-42c5-bbe2-e1e34149324b)
     
-
-## Design & Planning
-
-1. 타겟 환경 및 기대 사양
-    1. 64비트 프로세서와 운영 체제가 필요
-    2. 운영 체제: Windows 10 64bit
-    3. 프로세서: intel Core i7 4770
-    4. 메모리: 8GB RAM MB RAM
-    5. 그래픽: NVIDIA GeForce GTX 970
-    6. DirectX: 버전 11
-    7. 저장공간: 2 GB 사용 가능 공간
-2. 프로덕트 백로그
-3. 개발 일정
-4. 형상관리계획
-    1. Git, Github를 사용해서 형상을 관리할 예정
-5. 테스팅
