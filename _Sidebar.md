@@ -1,6 +1,7 @@
 <h1> 🗓️ Planning </h1>
    <ul>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/Team-09-%EA%B2%8C%EC%9E%84-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C"> 게임 개발 계획서 </a></li>
+      <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/Team-09-%EC%84%B8%EB%B6%80-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C"> 게임 세부 개발 계획서 </a></li>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%98%91%EC%97%85%ED%88%B4-Jira-%EC%84%B8%ED%8C%85"> 협업툴 Jira 세팅 </a></li>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/Jira-tutorial-for-team"> Jira tutorial for team </a></li>
       <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/Team-rules"> Team rules </a></li>
