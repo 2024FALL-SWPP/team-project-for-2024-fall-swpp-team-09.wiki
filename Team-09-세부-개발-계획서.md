@@ -146,10 +146,10 @@
     6. DirectX: 버전 11
     7. 저장공간: 2 GB 사용 가능 공간
 2. 프로덕트 백로그
-    <img width="732" alt="스크린샷 2024-10-17 21 35 14" src="https://github.com/user-attachments/assets/504c68ca-ac18-4289-b62e-f14b07a9f282">
-    <img width="731" alt="스크린샷 2024-10-17 21 36 32" src="https://github.com/user-attachments/assets/aa01f5da-2a21-47cb-bb34-e44a42c2b61d">
-    <img width="646" alt="스크린샷 2024-10-17 21 38 13" src="https://github.com/user-attachments/assets/b0183b4e-e7f1-4f08-a1b6-96fdf3ce4b7f">
-    <img width="647" alt="스크린샷 2024-10-17 21 38 46" src="https://github.com/user-attachments/assets/08538ef9-8b17-4169-bcd3-0208f52236d2">
+<img width="732" alt="스크린샷 2024-10-17 21 35 14" src="https://github.com/user-attachments/assets/504c68ca-ac18-4289-b62e-f14b07a9f282">
+<img width="731" alt="스크린샷 2024-10-17 21 36 32" src="https://github.com/user-attachments/assets/aa01f5da-2a21-47cb-bb34-e44a42c2b61d">
+<img width="646" alt="스크린샷 2024-10-17 21 38 13" src="https://github.com/user-attachments/assets/b0183b4e-e7f1-4f08-a1b6-96fdf3ce4b7f">
+<img width="647" alt="스크린샷 2024-10-17 21 38 46" src="https://github.com/user-attachments/assets/08538ef9-8b17-4169-bcd3-0208f52236d2">
 
 3. 개발 일정
     1. 기획 / 디자인 : 10/2 ~ 10/13
