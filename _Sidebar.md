@@ -32,7 +32,7 @@
          💡 Sprint
       </summary>
       <ul>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.2"> Sprint 1 </a><li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241016-Sprint-1-%ED%9A%8C%EC%9D%98"> Sprint 1 킥오프 회의록 </a><li>
       </ul>
    </details>
    <details>
