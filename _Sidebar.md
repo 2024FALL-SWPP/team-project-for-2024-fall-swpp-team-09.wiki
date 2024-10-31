@@ -46,6 +46,7 @@
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10.4"> 241004 회의록 </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-10%E2%80%907"> 241007 회의록 </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241014-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 241014 회의록 </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241030-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 241030 회의록 </a></li>
       </ul>
    </details>
 
