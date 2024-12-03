@@ -32,7 +32,7 @@
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/11-13-Scrum-2%E2%80%902-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 2-2 회의록</a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/11-17-Scrum-2%E2%80%903-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 2-3 회의록</a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/11-23-Scrum-3%E2%80%901-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 3-1 회의록</a></li>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241028-Scrum-1%E2%80%903-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 3-2 회의록</a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/12-1-Scrum-3%E2%80%902-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 3-2 회의록</a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241028-Scrum-1%E2%80%903-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 스크럼 3-3 회의록</a></li>
       </ul>
    </details>
