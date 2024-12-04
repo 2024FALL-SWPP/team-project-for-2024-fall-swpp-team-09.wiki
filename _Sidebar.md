@@ -42,7 +42,7 @@
       </summary>
       <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241016-Sprint-1-%ED%9A%8C%EC%9D%98"> Sprint 1 킥오프 회의록 </a></li>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/241016-Sprint-1-%ED%9A%8C%EC%9D%98"> Sprint 2 킥오프 회의록 </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/11-6-Sprint2-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98%EB%A1%9D"> Sprint 2 킥오프 회의록 </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-09/wiki/11-20-Sprint3-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98"> Sprint 3 킥오프 회의록 </a></li>
       </ul>
    </details>
